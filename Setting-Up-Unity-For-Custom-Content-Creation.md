@@ -36,9 +36,7 @@ If you haven't used Unity before, now is a good time to familiarize yourself wit
 
 ## Extracting vanilla assets
 
-When making custom content, and especially moons, it's extremely helpful to have the vanilla assets available to reference/modify.
-
-This step will guide you through extracting the vanilla assets from the game files. By the end you will have a playable copy of the game inside of Unity.
+When making custom content, and especially moons, it's extremely helpful to have the vanilla assets available to reference/modify. This step will guide you through extracting the vanilla assets from the game files. By the end you will have a playable copy of the game inside of Unity.
 
 ### Prerequisites
 
@@ -75,42 +73,42 @@ After both packages are installed, close the package manager and go to `Tools > 
 
 In the inspector, set `Game Folder Path` to the location of your Lethal Company installation.
 
-Finally, go to `Tools > Unity Project Patcher > Open Window` and click `Run Patcher`. Make sure to read through dialogs and follow the instructions carefully. This process will take a while, but stay at the computer to answer any prompts that may appear.
+Finally, go to `Tools > Unity Project Patcher > Open Window` and click `Run Patcher`. Make sure to read through the dialogs and follow the instructions carefully. This process will take a while, but do stay at the computer to answer any prompts that may appear.
 
 Once the patcher is done, you should see a new folder in the project called `LethalCompany`. Inside of it all of the game's assets will be located. Feel free to have a look around!
 
 > [!TIP]
-> To play the game, go to `Scenes`, double click on `InitSceneLaunchOptions` and press the play button at the top of your screen.
+> To play the game in the editor, go to `LethalCompany/Game/Scenes`, double click on `InitSceneLaunchOptions` and press the play button at the top of your screen. Only LAN mode is supported in the editor.
 
 ## Adding LLL and dependencies
 
 Go back to `Tools > Unity Project Patcher > Open Window` and click on `Install BepInEx`. This will download and install BepInEx into the project.
 
-What remains is downloading LethalLevelLoader's and its dependencies' DLLs and adding them to the project. This can be done using a mod manager like [r2modman](https://thunderstore.io/c/lethal-company/p/ebkr/r2modman/) or [Gale](https://thunderstore.io/c/lethal-company/p/Kesomannen/GaleModManager/).
+What remains is to download LethalLevelLoader's and its dependencies' DLLs and add them to the project. This is easiest done using a mod manager like [r2modman](https://thunderstore.io/c/lethal-company/p/ebkr/r2modman/) or [Gale](https://thunderstore.io/c/lethal-company/p/Kesomannen/GaleModManager/).
 
-Create a new profile and install the latest version of LethalLevelLoader.
+1. Create a new profile and install the latest version of LethalLevelLoader.
 
-Launch the game (with mods) into the main menu and close it again.
+2. Launch the game (with mods) into the main menu and close it again.
 
-Open the profile's folder. This is done in different ways depending on the mod manager:
+3. Open the profile's folder. This is done in different ways depending on the mod manager:
 
-<details>
-<summary><b>r2modman</b></summary>
+   <details>
+   <summary><b>r2modman</b></summary>
 
-Go to settings and click on `Browse profile folder`.
-![alt text](assets/R2ModManBrowseProfile.png)
+   Go to settings and click on `Browse profile folder`.
+   ![alt text](assets/R2ModManBrowseProfile.png)
 
-</details>
+   </details>
 
-<details style="margin-bottom: 16px">
-<summary><b>Gale</b></summary>
+   <details style="margin-bottom: 16px">
+   <summary><b>Gale</b></summary>
 
-Go to `File > Open profile directory`.
-![alt text](assets/GaleBrowseProfile.png)
+   Go to `File > Open profile directory`.
+   ![alt text](assets/GaleBrowseProfile.png)
 
-</details>
+   </details>
 
-Navigate to `BepInEx/plugins` and copy the contents into the `Assets/LethalCompany/Mods/plugins` folder in your Unity project.
+4. Navigate to `BepInEx/plugins` and copy the contents into the `Assets/LethalCompany/Mods/plugins` folder in your Unity project.
 
 ![alt text](assets/CopyDependencies.png)
 
