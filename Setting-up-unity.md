@@ -96,7 +96,7 @@ What remains is to download LethalLevelLoader's and its dependencies' DLLs and a
    <summary><b>r2modman</b></summary>
 
    Go to settings and click on `Browse profile folder`.
-   ![alt text](assets/R2ModManBrowseProfile.png)
+   ![alt text](assets/R2modmanBrowseProfile.png)
 
    </details>
 
@@ -112,4 +112,4 @@ What remains is to download LethalLevelLoader's and its dependencies' DLLs and a
 
 ![alt text](assets/CopyDependencies.png)
 
-With that, you're all set up and ready to start creating custom content for Lethal Company!
+Now you're all set up to start creating custom content for Lethal Company!
