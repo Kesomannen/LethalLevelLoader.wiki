@@ -113,3 +113,9 @@ What remains is to download LethalLevelLoader's and its dependencies' DLLs and a
 ![alt text](assets/CopyDependencies.png)
 
 Now you're all set up to start creating custom content for Lethal Company!
+
+<style>
+    img {
+        max-width: 200px;
+    }
+</style>
